@@ -4,7 +4,9 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
+  const [descount, setDescount] = useState(10)
+
 
   return (
     <>
@@ -22,6 +24,12 @@ function App() {
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
         </button>
+<br></br>
+         <button onClick={() => setDescount((descount) => descount - 1)}>
+          descount is {descount}
+        </button>
+<br></br>
+      
         <p>
           Edit <code>src/App.jsx</code> and save to test HMR
         </p>
