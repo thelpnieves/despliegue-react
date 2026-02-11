@@ -1,8 +1,26 @@
 
-function Perfil({nombre,apellido,edad,pais,profesion,experiencia,email,telefono,seguidores,descripcion,activo}){
+function Perfil(props) {
+  const { ingreso} = props;
+   const { nombre,
+    apellido,
+    edad,
+    pais,
+    profesion,
+    experiencia,
+    email,
+    telefono,
+    seguidores,
+    descripcion,
+    activo } = props;
+    const { usuario, clave } = ingreso;
+
   return (
-      <div id= "items">
-      <h2>Perfil del Usuario</h2> 
+    <div id="items">
+      <h2>Perfil del Usuario</h2>
+      
+      <p>Usuario: {usuario}</p>
+      <p>Clave: {clave}</p>
+      
       <p>Nombre: {nombre}</p>
       <p>Apellido: {apellido}</p>
       <p>Edad: {edad}</p>
@@ -17,6 +35,8 @@ function Perfil({nombre,apellido,edad,pais,profesion,experiencia,email,telefono,
     </div>
   );
 }
-   
 
 export default Perfil;
+
+
+
